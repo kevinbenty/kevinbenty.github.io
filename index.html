@@ -1,132 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ML Portfolio - KEVIN BENTY</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Benty, physics-based audio and edge AI</title>
+<meta name="description" content="Kevin Benty builds physics-based models of sound and AI that runs on small hardware. MSc student at Chalmers, Gothenburg.">
+<link rel="canonical" href="https://kevinbenty.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kevinbenty.github.io/">
+<meta property="og:title" content="Kevin Benty">
+<meta property="og:description" content="I model how things sound from their physics, and build AI that runs on small, cheap hardware.">
+<meta property="og:image" content="https://kevinbenty.github.io/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kevin Benty’s name beside a 3D chenda drum on a yellow background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4b81c">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%230f3b2e'/><circle cx='16' cy='16' r='10' fill='%23f3e6cb'/></svg>">
+<link rel="preload" href="fonts/anek-malayalam-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="bar">
+  <a href="#top">Kevin Benty</a>
+  <nav aria-label="Main"><a href="#work">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+</header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Your Name</h1>
-            <p class="subtitle">Machine Learning Engineer & AI Enthusiast</p>
-            <div>
-                <a href="#projects" class="cta-button">View My Work</a>
-                <a href="#contact" class="cta-button secondary">Get in Touch</a>
-            </div>
-        </div>
-    </section>
+<main id="top">
+  <section class="stage" aria-label="Introduction">
+    <div class="view">
+      <canvas id="drum" aria-hidden="true"></canvas>
+      <div class="pitches" aria-hidden="true"></div>
 
-    <section id="projects" class="projects">
-        <h2 class="section-title">ML Projects</h2>
-        <div class="projects-grid">
-            <!-- Project 1: Your ML Project -->
-            <div class="project-card">
-                <h3>Your ML Project Title</h3>
-                <p>Brief description of your machine learning project. Explain what problem it solves, the approach you took, and the results achieved. Make it compelling and clear.</p>
-                <div class="tech-stack">
-                    <span class="tech-tag">Python</span>
-                    <span class="tech-tag">TensorFlow</span>
-                    <span class="tech-tag">Scikit-learn</span>
-                </div>
-                <div class="project-links">
-                    <a href="#" target="_blank">View Code →</a>
-                    <a href="#" target="_blank">Demo →</a>
-                </div>
-            </div>
+      <div class="hero">
+        <h1><span>Kevin</span> <span>Benty</span></h1>
+        <p>I model how things sound from their physics, and build AI that runs on small, cheap hardware.</p>
+        <button id="hit" type="button">Hit the drum</button>
+      </div>
 
-            <!-- Project 2: Additional Project -->
-            <div class="project-card">
-                <h3>Another Project</h3>
-                <p>Add more projects here to showcase your diverse skills. Include 2-4 of your best work to demonstrate breadth and depth in machine learning.</p>
-                <div class="tech-stack">
-                    <span class="tech-tag">PyTorch</span>
-                    <span class="tech-tag">NLP</span>
-                    <span class="tech-tag">Transformers</span>
-                </div>
-                <div class="project-links">
-                    <a href="#" target="_blank">View Code →</a>
-                    <a href="#" target="_blank">Demo →</a>
-                </div>
-            </div>
+      <div class="caption" data-cap="1">
+        <h2>One hit is many shapes</h2>
+        <p>A drum skin never moves in just one way. Every hit is a stack of simple vibrations, each with its own pitch.</p>
+        <p class="aside">Click a shape to hear it alone.</p>
+      </div>
+      <div class="caption" data-cap="2">
+        <h2>I take the sound apart</h2>
+        <p>This is a chenda, <span lang="ml">ചെണ്ട</span>, the temple drum of Kerala, where I’m from. My ISMIR 2026 paper fits a physical model to a recording of one, then reads off how strongly each shape rang and what that says about the drum.</p>
+        <p class="aside">The drum on this page uses the textbook formula for a round skin, which is simpler than the model in the paper.</p>
+      </div>
+    </div>
+  </section>
 
-            <!-- Project 3: Additional Project -->
-            <div class="project-card">
-                <h3>Data Analysis Project</h3>
-                <p>Showcase projects with real-world data. Include metrics, results, and impact. Each project tells a story about your problem-solving abilities.</p>
-                <div class="tech-stack">
-                    <span class="tech-tag">Pandas</span>
-                    <span class="tech-tag">Matplotlib</span>
-                    <span class="tech-tag">Statistical Analysis</span>
-                </div>
-                <div class="project-links">
-                    <a href="#" target="_blank">View Code →</a>
-                    <a href="#" target="_blank">Demo →</a>
-                </div>
-            </div>
-        </div>
-    </section>
+  <section class="work" id="work">
+    <h2 class="big">Projects</h2>
 
-    <section id="about" class="about">
-        <div class="about-content">
-            <div class="about-text">
-                <h2>About Me</h2>
-                <p>Write a compelling bio about yourself, your background, and your passion for machine learning. Share your journey and what drives you in AI/ML.</p>
-                <p>Highlight your experience, education, and what makes you unique. Employers want to understand not just your skills, but who you are as a professional.</p>
-                
-                <div class="skills">
-                    <div class="skill">
-                        <div class="skill-name">Machine Learning</div>
-                        <div class="skill-desc">Deep Learning, NLP, Computer Vision</div>
-                    </div>
-                    <div class="skill">
-                        <div class="skill-name">Programming</div>
-                        <div class="skill-desc">Python, SQL, JavaScript</div>
-                    </div>
-                    <div class="skill">
-                        <div class="skill-name">Tools & Frameworks</div>
-                        <div class="skill-desc">TensorFlow, PyTorch, Scikit-learn</div>
-                    </div>
-                    <div class="skill">
-                        <div class="skill-name">Deployment</div>
-                        <div class="skill-desc">Docker, AWS, Flask/FastAPI</div>
-                    </div>
-                </div>
-            </div>
-            <div>
-                <div class="photo-placeholder">
-                    <div style="font-size: 3rem; font-weight: 700; margin-bottom: 0.5rem;">Your Photo</div>
-                    <p>Replace this with a professional photo or an interesting ML-related visualization</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <article class="project" id="crack">
+      <figure>
+        <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A crack spreading across concrete as you scroll">
+          <rect width="600" height="600" fill="#c9cdc6"/>
+          <g class="pores"></g>
+          <g class="lines" fill="none" stroke="#0f3b2e" stroke-linejoin="round" stroke-linecap="round">
+            <path stroke-width="9" d="M-5 118 L62 140 L96 182 L150 190 L188 246 L240 262 L262 318 L330 330 L362 392 L428 410 L462 470 L530 486 L606 548"/>
+            <path stroke-width="5" d="M188 246 L210 196 L262 170 L286 112 L340 88 L356 20"/>
+            <path stroke-width="5" d="M262 318 L228 372 L236 430 L190 476 L196 606"/>
+            <path stroke-width="4" d="M428 410 L470 366 L526 356 L560 300 L606 288"/>
+            <path stroke-width="3" d="M236 430 L290 470 L304 528 L350 560"/>
+          </g>
+        </svg>
+        <figcaption><ol class="severity"><li>No crack</li><li>Light</li><li>Medium</li><li>Heavy</li></ol></figcaption>
+      </figure>
+      <div class="text">
+        <h3>Finding bridge cracks with a Raspberry Pi</h3>
+        <p>Bridges get inspected by eye, and rarely. We trained three networks to grade cracks from photos, then checked which ones could work on site, away from a server.</p>
+        <p>The vision transformer was the most accurate at 90.03%. MobileNetV2 reached 86.99% with far less computation, and runs at 3 to 5 frames per second on a Raspberry Pi 4B.</p>
+        <p class="links"><a href="https://doi.org/10.1109/RAICS66191.2025.11332603">Read the IEEE RAICS 2025 paper</a><a href="https://github.com/kevinbenty/Crack-Detection-Using-Deep-Learning-for-Edge-Devices">See the code</a></p>
+      </div>
+    </article>
 
-    <section id="contact" class="contact">
-        <h2>Let's Connect</h2>
-        <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Have an interesting project or opportunity? I'd love to hear about it. Feel free to reach out through any of these channels.</p>
-        <div class="contact-links">
-            <a href="mailto:your.email@example.com" class="contact-link">Email</a>
-            <a href="https://linkedin.com" target="_blank" class="contact-link">LinkedIn</a>
-            <a href="https://github.com" target="_blank" class="contact-link">GitHub</a>
-            <a href="https://twitter.com" target="_blank" class="contact-link">Twitter</a>
-        </div>
-    </section>
+    <article class="project flip" id="dams">
+      <figure>
+        <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Three dams in a valley releasing flood water in turn, above a town">
+          <defs>
+            <clipPath id="w1"><path d="M0 60 L150 60 L150 220 L60 220 Z"/></clipPath>
+            <clipPath id="w2"><path d="M168 220 L318 220 L318 350 L168 350 Z"/></clipPath>
+            <clipPath id="w3"><path d="M336 350 L470 350 L470 470 L336 470 Z"/></clipPath>
+          </defs>
+          <rect width="600" height="600" fill="#dbe9e2"/>
+          <g class="rain" stroke="#2c7fa3" stroke-width="4" stroke-linecap="round"></g>
+          <g fill="#2c7fa3">
+            <g clip-path="url(#w1)"><rect class="water" x="0" y="150" width="150" height="200"/></g>
+            <g clip-path="url(#w2)"><rect class="water" x="168" y="300" width="150" height="200"/></g>
+            <g clip-path="url(#w3)"><rect class="water" x="336" y="425" width="140" height="200"/></g>
+            <path class="spill" d="M168 205 h14 v145 h-14z"/><path class="spill" d="M336 335 h14 v135 h-14z"/><path class="spill" d="M488 455 h12 v83 h-12z"/>
+            <rect x="488" y="532" width="112" height="14"/>
+          </g>
+          <path fill="#0f3b2e" d="M0 60 L60 220 H150 V48 H168 V350 H318 V206 H336 V470 H470 V336 H488 V546 H600 V600 H0 Z"/>
+          <g fill="#7a2e17"><path d="M512 532 v-26 l14 -12 l14 12 v26z"/><path d="M546 532 v-36 l16 -14 l16 14 v36z"/></g>
+        </svg>
+      </figure>
+      <div class="text">
+        <h3>Helping three dams act as one</h3>
+        <p>When dams on one river release water separately, the town at the bottom gets all of it at once. DamSentinel watches the whole chain, spots broken sensors and early leaks, and plans releases 36 hours ahead. A person approves every big change.</p>
+        <p>It grew out of a multi-dam monitoring system I worked on, now Indian patent application 202641007819. So far the agent has run on simulated dams, not real ones.</p>
+      </div>
+    </article>
 
-    <footer>
-        <p>&copy; 2024 Your Name. All rights reserved. | Designed with creativity and code</p>
-    </footer>
+    <article class="project" id="patchy">
+      <figure><canvas id="particles" role="img" aria-label="Loose particles joining into a network as you scroll"></canvas></figure>
+      <div class="text">
+        <h3>How loose particles become a gel</h3>
+        <p>Give each particle two or three sticky patches and nothing else. As they stick more strongly, they link into chains, and the chains into clusters. I simulated this in 2D and compared the bond counts with Wertheim’s theory.</p>
+        <p>This was a course project at Chalmers, coded with AI assistance. The picture is an illustration, not simulation output.</p>
+        <p class="links"><a href="https://github.com/kevinbenty/patchy-particles-2d">See the code</a></p>
+      </div>
+    </article>
 
-    <script src="script.js"></script>
+    <div class="more">
+      <h3>Two more</h3>
+      <ul>
+        <li><a href="https://github.com/kevinbenty/autonomous-drone-wild-boar-detection">Wild boar drone</a> <span>A Raspberry Pi drone that spots wild boar with a vision model and scares them off.</span></li>
+        <li><a href="https://kevinbenty.github.io/pharmarep-crm/">PharmaRep CRM</a> <span>A tool for pharma field reps to log and review their meetings with doctors, built with React, FastAPI and LangGraph.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="background" id="background">
+    <h2 class="big">Background</h2>
+    <dl>
+      <div><dt>2026 to now</dt><dd><strong>MSc Complex Adaptive Systems</strong> Chalmers University of Technology, Gothenburg</dd></div>
+      <div><dt>2025 to 2026</dt><dd><strong>Embedded systems intern</strong> Synodic Space Labs, November to April</dd></div>
+      <div><dt>2025</dt><dd><strong>B.Tech Electronics and Communication</strong> Government Engineering College Idukki, Kerala</dd></div>
+    </dl>
+    <p class="tools">I mostly work in Python with PyTorch and TensorFlow, and in C and MATLAB. I have put models on the Raspberry Pi, Jetson Nano and Coral TPU.</p>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2 class="big">Working on sound, sensors or small AI?</h2>
+  <p>I’m in Gothenburg and looking for part-time work and research projects alongside my studies.</p>
+  <p class="links"><a href="https://www.linkedin.com/in/kevin-benty/">Message me on LinkedIn</a><a href="https://github.com/kevinbenty">See my GitHub</a></p>
+</footer>
+<script src="main.js" defer></script>
 </body>
 </html>
