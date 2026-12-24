@@ -66,21 +66,35 @@ footer p{margin-top:1.8rem;max-width:36em;color:#fff}
 footer .links{font-size:1.25em;color:var(--turmeric)}
 
 @media(max-width:760px){
-  .bar{padding-block:.9rem}
-  .bar>a{display:none}
-  .bar nav{width:100%;justify-content:space-between}
-  .hero{width:auto;right:var(--gap);bottom:1.6rem}
-  .hero h1 span{display:inline}
-  .hero h1{font-size:min(20.5vw,15svh);font-stretch:78%;margin-bottom:.22em;white-space:nowrap}
-  .hero p{font-size:1.05em}
-  button{margin-top:1rem}
-  .caption{top:auto;inset:auto 0 0;transform:none;width:auto;padding:1.1rem var(--gap) 1.5rem;background:var(--turmeric)}
-  .caption h2{font-size:clamp(1.9rem,9vw,2.7rem)}
-  .caption p{font-size:.98em;line-height:1.4}
-  .caption .aside{font-size:.86em}
   .project,.project.flip{grid-template-columns:minmax(0,1fr)}
   .flip figure{order:0}
   #crack figure,#dams figure{margin-inline:calc(-1*var(--gap))}
   dl div{grid-template-columns:1fr;gap:.1rem}
+}
+@media(max-width:760px) and (orientation:portrait){
+  .bar{padding-block:.9rem}
+  .bar>a{display:none}
+  .bar nav{width:100%;justify-content:space-between}
+  .hero{width:auto;right:var(--gap);bottom:1.4rem}
+  .hero h1{font-size:min(20.5vw,13svh);font-stretch:78%;margin-bottom:.2em;white-space:nowrap}
+  .hero h1 span{display:inline}
+  .hero p{font-size:1.05em}
+  button{margin-top:.9rem}
+  .caption{inset:auto 0 0;transform:none;width:auto;padding:.9rem var(--gap) 1.2rem;background:var(--turmeric)}
+  .caption h2{font-size:clamp(1.8rem,8.6vw,2.7rem);margin-bottom:.3em}
+  .caption p{font-size:.96em;line-height:1.38}
+  .caption p+p{margin-top:.55em}
+  .caption .aside{font-size:.84em}
+}
+@media(max-height:520px) and (orientation:landscape){
+  .bar{padding-block:.6rem}
+  .hero{bottom:1rem}
+  .hero h1{font-size:min(11vw,25svh);margin-bottom:.22em}
+  .hero p,.caption p{font-size:.95rem;line-height:1.32}
+  button{margin-top:.7rem;font-size:.95rem}
+  .caption{top:54%;width:46vw}
+  .caption h2{font-size:1.8rem;margin-bottom:.3em}
+  .caption p+p{margin-top:.5em}
+  .caption .aside{font-size:.8rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
